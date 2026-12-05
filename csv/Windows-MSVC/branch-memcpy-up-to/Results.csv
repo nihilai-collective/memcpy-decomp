@@ -1,0 +1,14 @@
+# branch-memcpy-up-to Stage Results
+#CPU: INTEL(R) XEON(R) PLATINUM 8573C-AVX512
+#OS: Windows-10.0.26100
+#Compiler: MSVC-19.52.37029.0
+
+# branch-memcpy-up-to Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,60,400,true,5,10,10,100000,30
+
+Library,Wins,Ties,Losses
+memcpy_decomp_up_to,12,0,0
+memcpy_decomp_anti_opt_up_to,0,0,12
+std_memcpy,0,0,12

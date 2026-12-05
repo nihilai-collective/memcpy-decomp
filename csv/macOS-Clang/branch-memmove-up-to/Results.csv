@@ -1,0 +1,13 @@
+# branch-memmove-up-to Stage Results
+#CPU: Apple M1 (Virtual)-NEON
+#OS: macOS-25.6.0
+#Compiler: Clang-23.1.6
+
+# branch-memmove-up-to Stage Config
+
+ClearCpuCachesBeforeIterations,MeasuredIterationCount,MaxIterationCount,IncludeNonConvergedResults,ConvergenceThreshold (%),MaxTimeInS,RseThreshold (%),MaxK,MinK
+true,60,400,true,5,10,10,100000,30
+
+Library,Wins,Ties,Losses
+memmove_decomp_up_to,12,0,0
+std_memmove,0,0,12
