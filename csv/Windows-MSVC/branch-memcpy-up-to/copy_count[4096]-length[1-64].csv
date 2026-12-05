@@ -1,0 +1,4 @@
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+memcpy_decomp_up_to,4083.92,0.731623,304.784ms,132997,214,1.10489e+07,31057.5,1.77652,0.535834,Win,true
+std_memcpy,3049.29,0.796494,403.451ms,133022,96,1.05411e+07,41603.1,0.212373,0.718538,Loss,true
+memcpy_decomp_anti_opt_up_to,2.26842,1.00321,23195ms,132988,30,9.43808e+12,5.59099e+07,1.08735,966.95,Loss,true

@@ -1,0 +1,3 @@
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+memset_decomp_up_to,10010.2,0.605586,246.305ms,261181,192,4.35965e+06,24882.8,1.11562,0.218582,Win,true
+std_memset,4314.51,0.313079,565.598ms,261102,384,1.2537e+07,57713.5,0.625964,0.507921,Loss,true

@@ -1,0 +1,3 @@
+Library,Throughput (MB/s),RSE (%),Window Duration,File Size (Bytes),Window Samples (k),Variance,Latency / Run (ns),Mean Convergence (%),Cycles/Byte,Position,Converged
+memmove_decomp_up_to,12964.2,0.266414,191.101ms,265414,214,579006,19524.4,0.0946769,0.190717,Win,true
+std_memmove,8863.25,0.239161,287.742ms,265673,214,1.00024e+06,28586,0.502053,0.279078,Loss,true
